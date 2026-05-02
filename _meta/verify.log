@@ -1,0 +1,119 @@
+2026-05-03 01:52:52 URL:http://localhost:8765/ [7798/7798] -> "localhost:8765/index.html.tmp.tmp" [1]
+http://localhost:8765/robots.txt:
+2026-05-03 01:52:52 ERROR 404: File not found.
+2026-05-03 01:52:52 URL: http://localhost:8765/img/bg.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/copy.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/main_01.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/main_02.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/main_03.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/main_04.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/main_05.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/main_06.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/gametitle.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/m_01.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/m_02.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL:http://localhost:8765/waza.html [5086/5086] -> "localhost:8765/waza.html.tmp.tmp" [1]
+2026-05-03 01:52:52 URL: http://localhost:8765/img/waza.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/ryu-ken.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/chara01.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/chara02.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/chara03.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/chara04.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/chara05.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/line.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/gamen01.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/gamen02.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/gamen03.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/gamen04.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/gamen05.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/gamen06.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/gamen07.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/gamen08.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/gamen09.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/image/capcom-s.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/common_img/butt_capcom_home_clear01.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/common_img/cls.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/common_img/butt_capcom_game_clear01.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/common_img/butt_capcom_shop_clear01.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/common_img/butt_capcom_fun_clear01.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:52 URL: http://localhost:8765/img/waza_title01.gif 200 OK
+unlink: No such file or directory
+No data received.
+2026-05-03 01:52:53 URL:http://localhost:8765/index.html [7798/7798] -> "localhost:8765/index.html.tmp.tmp" [2]
+2026-05-03 01:52:53 URL: http://localhost:8765/img/h_back.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:53 URL: http://localhost:8765/img/waza_title02.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:53 URL: http://localhost:8765/img/waza01-01.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:53 URL: http://localhost:8765/img/waza01-02.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:53 URL: http://localhost:8765/img/waza02-01.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:53 URL: http://localhost:8765/img/waza03-01.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:53 URL: http://localhost:8765/img/waza03-02.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:53 URL: http://localhost:8765/img/waza08-01.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:53 URL: http://localhost:8765/img/waza04-01.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:53 URL: http://localhost:8765/img/waza04-02.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:53 URL: http://localhost:8765/img/waza05-01.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:53 URL: http://localhost:8765/img/waza05-02.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:53 URL: http://localhost:8765/img/waza06-01.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:53 URL: http://localhost:8765/img/waza06-02.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:53 URL: http://localhost:8765/img/waza06-03.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:53 URL: http://localhost:8765/img/waza07-01.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:53 URL: http://localhost:8765/img/waza07-02.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:53 URL: http://localhost:8765/img/waza07-03.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:52:53 URL: http://localhost:8765/img/back.gif 200 OK
+unlink: No such file or directory
+Found no broken links.
+
+FINISHED --2026-05-03 01:52:53--
+Total wall clock time: 1.0s
+Downloaded: 3 files, 20K in 0s (1.07 GB/s)

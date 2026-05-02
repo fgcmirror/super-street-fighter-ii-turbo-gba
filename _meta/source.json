@@ -1,0 +1,97 @@
+{
+  "slug": "super-street-fighter-ii-turbo-gba",
+  "title": "Super Street Fighter II Turbo Revival (GBA)",
+  "original_url": "http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/",
+  "original_host": "www.capcom.co.jp",
+  "original_scope": "/newproducts/consumer/gbasf2ad/",
+  "capture_mode": "wayback",
+  "primary_snapshot": "20110812045032",
+  "primary_snapshot_url": "https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/",
+  "live_fetched_at": null,
+  "complementary_snapshots": [
+    {
+      "ts": "20060518092503",
+      "asset": "img/back.gif"
+    },
+    {
+      "ts": "20060518092529",
+      "asset": "img/h_back.gif"
+    },
+    {
+      "ts": "20060518092602",
+      "asset": "img/waza01-01.gif"
+    },
+    {
+      "ts": "20060518092615",
+      "asset": "img/waza01-02.gif"
+    },
+    {
+      "ts": "20060518092631",
+      "asset": "img/waza02-01.gif"
+    },
+    {
+      "ts": "20040203140142",
+      "asset": "img/waza03-01.gif"
+    },
+    {
+      "ts": "20040203171447",
+      "asset": "img/waza03-02.gif"
+    },
+    {
+      "ts": "20060518092656",
+      "asset": "img/waza04-01.gif"
+    },
+    {
+      "ts": "20060518092709",
+      "asset": "img/waza04-02.gif"
+    },
+    {
+      "ts": "20060518092734",
+      "asset": "img/waza05-01.gif"
+    },
+    {
+      "ts": "20060518092748",
+      "asset": "img/waza05-02.gif"
+    },
+    {
+      "ts": "20060518092810",
+      "asset": "img/waza06-01.gif"
+    },
+    {
+      "ts": "20060518092825",
+      "asset": "img/waza06-02.gif"
+    },
+    {
+      "ts": "20060518092839",
+      "asset": "img/waza06-03.gif"
+    },
+    {
+      "ts": "20060518092906",
+      "asset": "img/waza07-01.gif"
+    },
+    {
+      "ts": "20060518092924",
+      "asset": "img/waza07-02.gif"
+    },
+    {
+      "ts": "20030621094033",
+      "asset": "img/waza07-03.gif"
+    },
+    {
+      "ts": "20030621122537",
+      "asset": "img/waza_title01.gif"
+    },
+    {
+      "ts": "20030621134428",
+      "asset": "img/waza_title02.gif"
+    },
+    {
+      "ts": "20060518093008",
+      "asset": "img/waza08-01.gif"
+    }
+  ],
+  "missing_assets": [],
+  "captured_at": "2026-05-02T23:31:44.179684Z",
+  "tool": "wget",
+  "notes": ""
+}

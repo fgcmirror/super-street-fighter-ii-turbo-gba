@@ -1,0 +1,504 @@
+--2026-05-03 01:30:05--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/
+Resolving web.archive.org (web.archive.org)... 207.241.237.3
+Connecting to web.archive.org (web.archive.org)|207.241.237.3|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 7221 (7.1K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/index.html’
+
+     0K .......                                               100%  984M=0s
+
+2026-05-03 01:30:07 (984 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/index.html’ saved [7221/7221]
+
+--2026-05-03 01:30:08--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/bg.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20110914012355id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/bg.gif [following]
+--2026-05-03 01:30:09--  https://web.archive.org/web/20110914012355id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/bg.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 14388 (14K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/bg.gif’
+
+     0K .......... ....                                       100% 6.70G=0s
+
+2026-05-03 01:30:09 (6.70 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/bg.gif’ saved [14388/14388]
+
+--2026-05-03 01:30:10--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/copy.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019212254id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/copy.gif [following]
+--2026-05-03 01:30:11--  https://web.archive.org/web/20121019212254id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/copy.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 4489 (4.4K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/copy.gif’
+
+     0K ....                                                  100% 1.05G=0s
+
+2026-05-03 01:30:16 (1.05 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/copy.gif’ saved [4489/4489]
+
+--2026-05-03 01:30:17--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_01.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019212323id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_01.gif [following]
+--2026-05-03 01:30:19--  https://web.archive.org/web/20121019212323id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_01.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 8679 (8.5K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_01.gif’
+
+     0K ........                                              100%  920M=0s
+
+2026-05-03 01:30:19 (920 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_01.gif’ saved [8679/8679]
+
+--2026-05-03 01:30:20--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_02.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019212816id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_02.gif [following]
+--2026-05-03 01:30:23--  https://web.archive.org/web/20121019212816id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_02.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 12221 (12K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_02.gif’
+
+     0K .......... .                                          100% 2.28G=0s
+
+2026-05-03 01:30:24 (2.28 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_02.gif’ saved [12221/12221]
+
+--2026-05-03 01:30:24--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_03.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019200544id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_03.gif [following]
+--2026-05-03 01:30:26--  https://web.archive.org/web/20121019200544id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_03.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 5151 (5.0K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_03.gif’
+
+     0K .....                                                 100%  982M=0s
+
+2026-05-03 01:30:27 (982 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_03.gif’ saved [5151/5151]
+
+--2026-05-03 01:30:27--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_04.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019212958id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_04.gif [following]
+--2026-05-03 01:30:29--  https://web.archive.org/web/20121019212958id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_04.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 10409 (10K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_04.gif’
+
+     0K ..........                                            100% 1.62G=0s
+
+2026-05-03 01:30:30 (1.62 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_04.gif’ saved [10409/10409]
+
+--2026-05-03 01:30:31--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_05.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019212745id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_05.gif [following]
+--2026-05-03 01:30:32--  https://web.archive.org/web/20121019212745id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_05.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 14527 (14K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_05.gif’
+
+     0K .......... ....                                       100% 3.38G=0s
+
+2026-05-03 01:30:33 (3.38 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_05.gif’ saved [14527/14527]
+
+--2026-05-03 01:30:33--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_06.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019212829id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_06.gif [following]
+--2026-05-03 01:30:34--  https://web.archive.org/web/20121019212829id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_06.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 17002 (17K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_06.gif’
+
+     0K .......... ......                                     100% 22.7M=0.001s
+
+2026-05-03 01:30:35 (22.7 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/main_06.gif’ saved [17002/17002]
+
+--2026-05-03 01:30:35--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gametitle.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019212911id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gametitle.gif [following]
+--2026-05-03 01:30:37--  https://web.archive.org/web/20121019212911id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gametitle.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 8114 (7.9K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gametitle.gif’
+
+     0K .......                                               100% 7.56G=0s
+
+2026-05-03 01:30:37 (7.56 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gametitle.gif’ saved [8114/8114]
+
+--2026-05-03 01:30:38--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/m_01.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019200536id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/m_01.gif [following]
+--2026-05-03 01:30:39--  https://web.archive.org/web/20121019200536id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/m_01.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 2647 (2.6K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/m_01.gif’
+
+     0K ..                                                    100%  631M=0s
+
+2026-05-03 01:30:39 (631 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/m_01.gif’ saved [2647/2647]
+
+--2026-05-03 01:30:40--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/m_02.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019212224id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/m_02.gif [following]
+--2026-05-03 01:30:41--  https://web.archive.org/web/20121019212224id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/m_02.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 2745 (2.7K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/m_02.gif’
+
+     0K ..                                                    100%  873M=0s
+
+2026-05-03 01:30:41 (873 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/m_02.gif’ saved [2745/2745]
+
+--2026-05-03 01:30:42--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/waza.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20111012185243id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/waza.html [following]
+--2026-05-03 01:30:45--  https://web.archive.org/web/20111012185243id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/waza.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 4883 (4.8K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/waza.html’
+
+     0K ....                                                  100% 1.14G=0s
+
+2026-05-03 01:30:47 (1.14 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/waza.html’ saved [4883/4883]
+
+--2026-05-03 01:30:47--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/waza.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019212447id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/waza.gif [following]
+--2026-05-03 01:30:49--  https://web.archive.org/web/20121019212447id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/waza.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1593 (1.6K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/waza.gif’
+
+     0K .                                                     100%  506M=0s
+
+2026-05-03 01:30:50 (506 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/waza.gif’ saved [1593/1593]
+
+--2026-05-03 01:30:50--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/ryu-ken.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019212708id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/ryu-ken.gif [following]
+--2026-05-03 01:30:52--  https://web.archive.org/web/20121019212708id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/ryu-ken.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 12574 (12K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/ryu-ken.gif’
+
+     0K .......... ..                                         100% 2.93G=0s
+
+2026-05-03 01:30:52 (2.93 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/ryu-ken.gif’ saved [12574/12574]
+
+--2026-05-03 01:30:53--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara01.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019213050id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara01.gif [following]
+--2026-05-03 01:30:54--  https://web.archive.org/web/20121019213050id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara01.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 4852 (4.7K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara01.gif’
+
+     0K ....                                                  100% 46.7M=0s
+
+2026-05-03 01:30:55 (46.7 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara01.gif’ saved [4852/4852]
+
+--2026-05-03 01:30:55--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara02.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019212100id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara02.gif [following]
+--2026-05-03 01:30:59--  https://web.archive.org/web/20121019212100id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara02.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 5445 (5.3K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara02.gif’
+
+     0K .....                                                 100% 1.69G=0s
+
+2026-05-03 01:30:59 (1.69 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara02.gif’ saved [5445/5445]
+
+--2026-05-03 01:31:00--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara03.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019212846id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara03.gif [following]
+--2026-05-03 01:31:02--  https://web.archive.org/web/20121019212846id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara03.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 4415 (4.3K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara03.gif’
+
+     0K ....                                                  100%  842M=0s
+
+2026-05-03 01:31:02 (842 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara03.gif’ saved [4415/4415]
+
+--2026-05-03 01:31:03--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara04.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019200327id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara04.gif [following]
+--2026-05-03 01:31:04--  https://web.archive.org/web/20121019200327id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara04.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 6253 (6.1K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara04.gif’
+
+     0K ......                                                100%  181M=0s
+
+2026-05-03 01:31:05 (181 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara04.gif’ saved [6253/6253]
+
+--2026-05-03 01:31:05--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara05.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019212518id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara05.gif [following]
+--2026-05-03 01:31:06--  https://web.archive.org/web/20121019212518id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara05.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 4689 (4.6K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara05.gif’
+
+     0K ....                                                  100% 2.18G=0s
+
+2026-05-03 01:31:07 (2.18 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/chara05.gif’ saved [4689/4689]
+
+--2026-05-03 01:31:08--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/line.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019200524id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/line.gif [following]
+--2026-05-03 01:31:09--  https://web.archive.org/web/20121019200524id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/line.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 202 [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/line.gif’
+
+     0K                                                       100% 64.2M=0s
+
+2026-05-03 01:31:10 (64.2 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/line.gif’ saved [202/202]
+
+--2026-05-03 01:31:11--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen01.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019212753id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen01.gif [following]
+--2026-05-03 01:31:12--  https://web.archive.org/web/20121019212753id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen01.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 10639 (10K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen01.gif’
+
+     0K ..........                                            100% 4.95G=0s
+
+2026-05-03 01:31:12 (4.95 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen01.gif’ saved [10639/10639]
+
+--2026-05-03 01:31:13--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen02.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019212126id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen02.gif [following]
+--2026-05-03 01:31:14--  https://web.archive.org/web/20121019212126id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen02.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 11335 (11K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen02.gif’
+
+     0K .......... .                                          100% 1.17G=0s
+
+2026-05-03 01:31:15 (1.17 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen02.gif’ saved [11335/11335]
+
+--2026-05-03 01:31:15--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen03.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019212159id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen03.gif [following]
+--2026-05-03 01:31:17--  https://web.archive.org/web/20121019212159id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen03.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 9114 (8.9K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen03.gif’
+
+     0K ........                                              100% 2.83G=0s
+
+2026-05-03 01:31:17 (2.83 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen03.gif’ saved [9114/9114]
+
+--2026-05-03 01:31:18--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen04.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019195918id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen04.gif [following]
+--2026-05-03 01:31:19--  https://web.archive.org/web/20121019195918id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen04.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 9302 (9.1K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen04.gif’
+
+     0K .........                                             100% 4.33G=0s
+
+2026-05-03 01:31:19 (4.33 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen04.gif’ saved [9302/9302]
+
+--2026-05-03 01:31:20--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen05.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019200528id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen05.gif [following]
+--2026-05-03 01:31:21--  https://web.archive.org/web/20121019200528id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen05.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 9061 (8.8K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen05.gif’
+
+     0K ........                                              100% 2.81G=0s
+
+2026-05-03 01:31:21 (2.81 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen05.gif’ saved [9061/9061]
+
+--2026-05-03 01:31:22--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen06.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019212730id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen06.gif [following]
+--2026-05-03 01:31:23--  https://web.archive.org/web/20121019212730id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen06.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 10310 (10K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen06.gif’
+
+     0K ..........                                            100% 2.40G=0s
+
+2026-05-03 01:31:23 (2.40 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen06.gif’ saved [10310/10310]
+
+--2026-05-03 01:31:24--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen07.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019195855id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen07.gif [following]
+--2026-05-03 01:31:26--  https://web.archive.org/web/20121019195855id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen07.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 11284 (11K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen07.gif’
+
+     0K .......... .                                          100% 2.63G=0s
+
+2026-05-03 01:31:26 (2.63 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen07.gif’ saved [11284/11284]
+
+--2026-05-03 01:31:27--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen08.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019212803id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen08.gif [following]
+--2026-05-03 01:31:27--  https://web.archive.org/web/20121019212803id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen08.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 8968 (8.8K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen08.gif’
+
+     0K ........                                              100% 4.18G=0s
+
+2026-05-03 01:31:28 (4.18 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen08.gif’ saved [8968/8968]
+
+--2026-05-03 01:31:28--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen09.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20121019200517id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen09.gif [following]
+--2026-05-03 01:31:30--  https://web.archive.org/web/20121019200517id_/http://www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen09.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 9141 (8.9K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen09.gif’
+
+     0K ........                                              100% 1.06G=0s
+
+2026-05-03 01:31:31 (1.06 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/gbasf2ad/img/gamen09.gif’ saved [9141/9141]
+
+--2026-05-03 01:31:31--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/newproducts/consumer/image/capcom-s.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20110520104630id_/http://www.capcom.co.jp/newproducts/consumer/image/capcom-s.gif [following]
+--2026-05-03 01:31:32--  https://web.archive.org/web/20110520104630id_/http://www.capcom.co.jp/newproducts/consumer/image/capcom-s.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1109 (1.1K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/image/capcom-s.gif’
+
+     0K .                                                     100% 1.03G=0s
+
+2026-05-03 01:31:33 (1.03 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/newproducts/consumer/image/capcom-s.gif’ saved [1109/1109]
+
+--2026-05-03 01:31:33--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/common_img/butt_capcom_home_clear01.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20110812125748id_/http://www.capcom.co.jp/common_img/butt_capcom_home_clear01.gif [following]
+--2026-05-03 01:31:35--  https://web.archive.org/web/20110812125748id_/http://www.capcom.co.jp/common_img/butt_capcom_home_clear01.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1095 (1.1K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/common_img/butt_capcom_home_clear01.gif’
+
+     0K .                                                     100%  522M=0s
+
+2026-05-03 01:31:35 (522 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/common_img/butt_capcom_home_clear01.gif’ saved [1095/1095]
+
+--2026-05-03 01:31:36--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/common_img/cls.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20110812125710id_/http://www.capcom.co.jp/common_img/cls.gif [following]
+--2026-05-03 01:31:37--  https://web.archive.org/web/20110812125710id_/http://www.capcom.co.jp/common_img/cls.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 49 [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/common_img/cls.gif’
+
+     0K                                                       100% 15.6M=0s
+
+2026-05-03 01:31:38 (15.6 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/common_img/cls.gif’ saved [49/49]
+
+--2026-05-03 01:31:38--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/common_img/butt_capcom_game_clear01.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20110812125654id_/http://www.capcom.co.jp/common_img/butt_capcom_game_clear01.gif [following]
+--2026-05-03 01:31:39--  https://web.archive.org/web/20110812125654id_/http://www.capcom.co.jp/common_img/butt_capcom_game_clear01.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 936 [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/common_img/butt_capcom_game_clear01.gif’
+
+     0K                                                       100%  112M=0s
+
+2026-05-03 01:31:40 (112 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/common_img/butt_capcom_game_clear01.gif’ saved [936/936]
+
+--2026-05-03 01:31:40--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/common_img/butt_capcom_shop_clear01.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20110812125630id_/http://www.capcom.co.jp/common_img/butt_capcom_shop_clear01.gif [following]
+--2026-05-03 01:31:41--  https://web.archive.org/web/20110812125630id_/http://www.capcom.co.jp/common_img/butt_capcom_shop_clear01.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1337 (1.3K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/common_img/butt_capcom_shop_clear01.gif’
+
+     0K .                                                     100%  255M=0s
+
+2026-05-03 01:31:41 (255 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/common_img/butt_capcom_shop_clear01.gif’ saved [1337/1337]
+
+--2026-05-03 01:31:42--  https://web.archive.org/web/20110812045032id_/http://www.capcom.co.jp/common_img/butt_capcom_fun_clear01.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20110812125821id_/http://www.capcom.co.jp/common_img/butt_capcom_fun_clear01.gif [following]
+--2026-05-03 01:31:43--  https://web.archive.org/web/20110812125821id_/http://www.capcom.co.jp/common_img/butt_capcom_fun_clear01.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1306 (1.3K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/common_img/butt_capcom_fun_clear01.gif’
+
+     0K .                                                     100%  623M=0s
+
+2026-05-03 01:31:43 (623 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/super-street-fighter-ii-turbo-gba/.cache/wget/web.archive.org/web/20110812045032id_/http:/www.capcom.co.jp/common_img/butt_capcom_fun_clear01.gif’ saved [1306/1306]
+
+FINISHED --2026-05-03 01:31:43--
+Total wall clock time: 1m 38s
+Downloaded: 36 files, 242K in 0.001s (241 MB/s)
